@@ -14,12 +14,37 @@
 
 html {
   scroll-behavior: smooth;
+  /* Prevent horizontal scroll on mobile */
+  overflow-x: hidden;
 }
 
 body {
   background-color: var(--color-warm-ivory);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Anchor targets and form inputs should have space above them when scrolled into view (below fixed navbar) */
+[id],
+input:focus,
+textarea:focus,
+select:focus {
+  scroll-margin-top: 100px;
+}
+
+/* Prevent iOS auto-zoom on input focus by ensuring min 16px font size */
+@media (max-width: 640px) {
+  input,
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
+}
+
+/* Prevent layout shift/scroll anchor jumping in forms */
+form {
+  overflow-anchor: none;
 }
 
 /* Scrollbar styling */

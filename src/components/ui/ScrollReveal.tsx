@@ -13,10 +13,10 @@ interface ScrollRevealProps {
 
 export function ScrollReveal({ children, direction = 'up', delay = 0, className }: ScrollRevealProps) {
   const directionOffset = {
-    up: { y: 40, x: 0 },
-    down: { y: -40, x: 0 },
-    left: { x: 40, y: 0 },
-    right: { x: -40, y: 0 },
+    up: { y: 30, x: 0 },
+    down: { y: -30, x: 0 },
+    left: { x: 30, y: 0 },
+    right: { x: -30, y: 0 },
   };
 
   return (
@@ -30,13 +30,13 @@ export function ScrollReveal({ children, direction = 'up', delay = 0, className 
         x: 0, 
         y: 0 
       }}
-      viewport={{ once: true, margin: '-100px' }}
+      viewport={{ once: true, margin: '-50px' }}
       transition={{ 
-        duration: 0.6, 
+        duration: 0.5, 
         ease: 'easeOut', 
         delay 
       }}
-      className={className}
+      className={cn(className)}
     >
       {children}
     </motion.div>

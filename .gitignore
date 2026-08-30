@@ -39,3 +39,19 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# build artifacts & large payloads
+composio_payload.json
+payload.json
+batch0.json
+push_batch_*.json
+push_image_batch_*.json
+src_batch_*.json
+src_payload.json
+src_payload_compact.json
+chunk_*.txt
+*.py
+
+# misc docs (optional — remove if you want these in repo)
+*.docx
+*.pdf

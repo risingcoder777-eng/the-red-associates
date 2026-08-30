@@ -4,57 +4,65 @@ export const expertiseAreas: ExpertiseArea[] = [
   {
     id: 'civil-property',
     title: 'Civil & Property Litigation',
-    description: 'Expert representation in property disputes, civil rights cases, and contractual obligations.',
+    description: 'Legal proceedings concerning rights, responsibilities and interests arising from property, contracts, financial transactions and other civil relationships.',
     icon: 'Scale',
-    slug: '/expertise#civil-property'
+    slug: '/expertise/civil-property-litigation',
+    pageSlug: 'civil-property-litigation'
   },
   {
     id: 'criminal',
     title: 'Criminal Litigation',
-    description: 'Vigorous defense in criminal proceedings, ensuring your rights are protected.',
+    description: 'Legal representation in criminal proceedings from initial complaint or investigation through trial, appeal and other proceedings.',
     icon: 'Shield',
-    slug: '/expertise#criminal'
+    slug: '/expertise/criminal-litigation',
+    pageSlug: 'criminal-litigation'
   },
   {
     id: 'commercial',
-    title: 'Commercial & Corporate Litigation',
-    description: 'Strategic counsel for businesses in commercial disputes, mergers, and compliance.',
+    title: 'Corporate & Commercial Litigation',
+    description: 'Resolving disputes arising from business activities, commercial transactions, contracts, corporate relationships and financial obligations.',
     icon: 'Building2',
-    slug: '/expertise#commercial'
+    slug: '/expertise/commercial-corporate-litigation',
+    pageSlug: 'commercial-corporate-litigation'
   },
   {
     id: 'family',
     title: 'Family & Matrimonial Litigation',
-    description: 'Compassionate legal support in divorce, custody, adoption, and family matters.',
+    description: 'Legal proceedings arising from marriage, family relationships, separation, financial responsibilities and child-related matters.',
     icon: 'Heart',
-    slug: '/expertise#family'
+    slug: '/expertise/family-matrimonial-litigation',
+    pageSlug: 'family-matrimonial-litigation'
   },
   {
     id: 'labour',
     title: 'Labour & Employment Litigation',
-    description: 'Comprehensive representation in workplace disputes and labor law compliance.',
+    description: 'Addressing disputes concerning employment relationships, workplace conditions, contractual obligations, wages and termination matters.',
     icon: 'Briefcase',
-    slug: '/expertise#labour'
+    slug: '/expertise/labour-employment-litigation',
+    pageSlug: 'labour-employment-litigation'
   },
   {
     id: 'tax',
     title: 'Tax Litigation',
-    description: 'Expert guidance in tax disputes, assessments, appeals, and regulatory compliance.',
+    description: 'Navigating tax disputes, compliance and proceedings involving assessments, appeals, tribunals and other statutory forums.',
     icon: 'FileText',
-    slug: '/expertise#tax'
+    slug: '/expertise/tax-litigation',
+    pageSlug: 'tax-litigation'
   },
   {
     id: 'ip',
     title: 'Intellectual Property Litigation',
-    description: 'Protection of patents, trademarks, copyrights, and trade secrets.',
+    description: 'Protecting and enforcing rights over creations, brands, inventions, artistic works, designs and other forms of intellectual property.',
     icon: 'Lightbulb',
-    slug: '/expertise#ip'
+    slug: '/expertise/intellectual-property-litigation',
+    pageSlug: 'intellectual-property-litigation'
   },
   {
     id: 'adr',
     title: 'Alternative Dispute Resolution',
-    description: 'Efficient resolution through mediation, arbitration, and negotiation.',
+    description: 'Resolving disputes through arbitration, mediation, conciliation and negotiation beyond traditional court proceedings.',
     icon: 'Handshake',
-    slug: '/expertise#adr'
+    slug: '/expertise/alternative-dispute-resolution',
+    pageSlug: 'alternative-dispute-resolution'
   }
 ];

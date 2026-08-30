@@ -4,21 +4,21 @@ export const coreValues: CoreValue[] = [
   {
     icon: 'Shield',
     title: 'Integrity',
-    description: 'We uphold the highest ethical standards in every case we handle.'
+    description: 'Professional conduct grounded in ethics, responsibility and transparency.'
   },
   {
     icon: 'Star',
-    title: 'Excellence',
-    description: 'We strive for exceptional outcomes through meticulous preparation and strategic thinking.'
+    title: 'Precision',
+    description: 'Careful attention to legal research, facts, documents and procedural requirements.'
   },
   {
     icon: 'Scale',
-    title: 'Advocacy',
-    description: 'We fight relentlessly for our clients rights and interests in every legal matter.'
+    title: 'Diligence',
+    description: 'Thorough preparation and considered analysis at every stage of a matter.'
   },
   {
     icon: 'Handshake',
-    title: 'Trust',
-    description: 'We build lasting relationships through transparency, reliability, and honest communication.'
+    title: 'Confidentiality',
+    description: 'Respect for the confidential nature of professional legal engagements.'
   }
 ];
